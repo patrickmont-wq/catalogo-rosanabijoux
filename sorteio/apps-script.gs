@@ -18,7 +18,7 @@
 // Fim dos cadastros, com o fuso de Brasília. null = aberto.
 // Tem que ser igual ao FIM_CADASTROS (ou à DATA_SORTEIO) do CONFIG da página.
 // Exemplo: '2026-11-28T20:00:00-03:00'
-const FIM_CADASTROS = null;
+const FIM_CADASTROS = '2026-12-06T13:00:00-03:00';
 
 const ABA = 'Cadastros';
 const CABECALHO = [
